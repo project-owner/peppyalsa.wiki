@@ -83,7 +83,7 @@ Run the program:
 The following image shows writer (ALSA plugin) and reader (peppyalsa-client) at the same time:
 
 <p align="center">
-[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/peppy.png|alt=peppy]]
+[[https://raw.githubusercontent.com/project-owner/peppyalsa/master/example.png|alt=example]]
 </p>
 
 ### Data format in the pipe
