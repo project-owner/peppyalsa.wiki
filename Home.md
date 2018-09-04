@@ -69,7 +69,7 @@ pcm_scope.peppyalsa {
 * **decay_ms** - this is optional parameter. It defines the time for changing signal from minimum (0) to maximum (32767). That affects the smoothness of the VU Meter. In most cases **500** should work fine.
 * **fifo_vu_name** - this is optional parameter which can be used to define different named pipe name. If this parameter was not defined then the plugin will use the default name **/home/pi/myfifo**.
 * **fifo_vu_max_value ** - this is optional parameter. It will define the maximum value of the VU Meter signal. If parameter was not defined then the value will be changing from 0 to 32767.
-* **fifo_vu_resampler** - this optional parameter which defines how often VU Meter signal will be sent to the named pipe. The value **1** menas that each incoming signal will be sent to the pipe. The value **2** will cause sending every second incoming signal and so on.
+* **fifo_vu_resampler** - this is optional parameter which defines how often VU Meter signal will be sent to the named pipe. The value **1** means that each incoming signal will be sent to the pipe. The value **2** will cause sending every second incoming signal and so on.
 * **show_tty_vu_meter** - this is optional parameter. If this parameter is **1** then VU Meter will be displayed in the window where playback was started. The VU Meter will be displayed using ASCII characters hence no graphical context is required (e.g. putty). That meter can be helpful during debugging.
  
 ### Usage
