@@ -35,6 +35,10 @@ As in the Express installation clone GitHub repository first (from /home/pi fold
 git clone https://github.com/project-owner/peppyalsa.git
 cd peppyalsa
 ```
+Install dependencies:
+```
+sudo apt-get install build-essential autoconf automake libtool libasound2-dev libfftw3-dev
+```
 Run the following commands to generate the Makefile:
 ```
 aclocal && libtoolize
